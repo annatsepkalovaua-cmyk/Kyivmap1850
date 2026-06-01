@@ -170,7 +170,7 @@
                         <td class="visible-with-data" id="Період активності" colspan="2"><strong>Період активності</strong><br />' + (feature.properties['Період активності'] !== null ? autolinker.link(String(feature.properties['Період активності']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <td colspan="2">' + (feature.properties['Назва об'єкту / Локація'] !== null ? autolinker.link(String(feature.properties['Назва об'єкту / Локація']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['Назва обєкту / Локація'] !== null ? autolinker.link(String(feature.properties['Назва обєкту / Локація']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
                         <td class="visible-with-data" id="Власник / Утримувач" colspan="2"><strong>Власник / Утримувач</strong><br />' + (feature.properties['Власник / Утримувач'] !== null ? autolinker.link(String(feature.properties['Власник / Утримувач']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
@@ -333,7 +333,7 @@
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['Назва об'єкту / Локація'] !== null?String('<div style="color: #323232; font-size: 10pt; font-family: \'Segoe UI Variable Display Semil\', sans-serif;">' + layer.feature.properties['Назва об'єкту / Локація']) + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__1'});
+            layer.bindTooltip((layer.feature.properties['Назва обєкту / Локація'] !== null?String('<div style="color: #323232; font-size: 10pt; font-family: \'Segoe UI Variable Display Semil\', sans-serif;">' + layer.feature.properties['Назва обєкту / Локація']) + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css__1'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
